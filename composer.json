@@ -27,7 +27,7 @@
         "symfony/var-dumper": "^6.2.3|^7.0"
     },
     "require-dev": {
-        "livewire/livewire": "^2.11|^3.3.5",
+        "livewire/livewire": "^3.3.5|^4.0",
         "mockery/mockery": "^1.5.1",
         "openai-php/client": "^0.8.1|^0.10",
         "orchestra/testbench": "8.22.3|^9.0|^10.0",
